@@ -1,0 +1,23 @@
+header {
+  background-color: aqua;
+  font-weight: bolder;
+}
+
+.box {
+  height: 200px;
+  width: 150px;
+  background-color: red;
+}
+
+nav {
+  background-color: red;
+}
+nav ul li {
+  font-size: 50px;
+}
+
+.box1, .box2 {
+  height: 200px;
+  width: 150px;
+  background-color: yellow;
+}/*# sourceMappingURL=new.css.map */

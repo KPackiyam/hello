@@ -1,0 +1,35 @@
+$h:200px;
+$w:150px;
+$bg:red;
+$font:50px;
+@import "header";
+
+.box{
+    height: $h;
+    width: $w;
+    background-color: $bg;
+}
+nav{
+background-color: $bg;
+ul{
+    li{font-size: $font;
+    
+
+    }
+}
+}
+@mixin box($h:200px,$w:200px){
+    height: $h;
+    width: $w;
+    border: 2px solid blue;
+    border-radius: 25px;
+}
+.box1{
+    height: 200px;
+    width:150px;
+    background-color: yellow;
+}
+.box2{
+    @extend .box1;
+    
+}
